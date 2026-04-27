@@ -1,0 +1,10 @@
+/* File: src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kita matiin scrollbar bawaan browser biar UI SaaS kita lebih clean (opsional) */
+body {
+  background-color: #f8fafc; /* slate-50 */
+  color: #1e293b; /* slate-800 */
+}
